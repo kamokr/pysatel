@@ -1,6 +1,6 @@
 # Satel Integra Python Client
 
-Python client for Satel Integra alarm panels over ETHM TCP protocol.
+Python client for Satel Integra alarm panels over ETHM TCP protocol. It is based on domoticz implementation (https://github.com/domoticz/domoticz/blob/development/hardware/SatelIntegra.cpp).
 
 ## What is included
 
@@ -22,12 +22,6 @@ Python client for Satel Integra alarm panels over ETHM TCP protocol.
 Run the example:
 
 ```powershell
-c:/Users/kamok/Desktop/pysatel/.venv/Scripts/python.exe example_program.py --host 192.168.1.50 --port 7094 --code 1234 --poll-ms 1000
-```
-
-Or with generic Python:
-
-```bash
 python example_program.py --host 192.168.1.50 --port 7094 --code 1234 --poll-ms 1000
 ```
 
